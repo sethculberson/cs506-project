@@ -5,3 +5,8 @@ node_modules/
 data/*
 .venv/
 .DS_Store
+
+# build outputs
+build/
+.pytest_cache/
+__pycache__/
